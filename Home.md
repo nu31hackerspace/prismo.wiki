@@ -1,28 +1,29 @@
-Welcome to the prismo wiki!
+# Welcome to the Prismo wiki!
 
-prismo – a simple access module that can be reproduced by everybody.
+**Prismo** is a simple NFC access module that anyone can build.
 
-The project was initially designed to be easily built by any maker, so we chose common, accessible, and easy-to-buy components. The device is a universal module that reads NFC keys/tags and outputs the result on one of two pins: the success pin or the error pin. So you can connect it to any hardware, such as a relay module, an electromagnet locker, a diode, etc.
+The project was designed to be easily reproduced by any maker, so we chose common, accessible, and affordable components. The device reads NFC keys/tags and signals the result via two output pins — one for success, one for failure — so you can drive a relay, electromagnet, LED, buzzer, or any other actuator.
+
+The module connects to your local network over WiFi and reports events via MQTT, making it easy to integrate into any smart home or access control setup.
 
 ## BOM
 
 ### The PCB
 
-The board is designed in KiCad as a single-layer PCB, with a spacing of at least 0.8mm between each track and pad. So you can make the board using any type of board manufacturing process.
+The board is designed in KiCad as a single-layer PCB, with a minimum spacing of 0.8mm between tracks and pads, so it can be manufactured using any standard process (including DIY etching or budget PCB services).
 
-### Components to buy
-- RKGB LED diode, 4 items
-- Resistor 100 ohms - 9 items, 4 for green color of the LED, 4 for blue color of the LED, one for the buzzer
-- Resistor 150 ohms - 4 items, for the red color of the LED
-- EPS32 C3 Super mini
-- Active Buzzer 3V
-- PN532
+### Components
 
-### PINS
-- PCB Board Pin Header male, 24 in total, 16 for supper mini (usually sold with the supper mini), 8 for PN532
-- PCB Board Pin Header male, one row for PN532, single row 8 Pin 
-
-### 
-- PCB Standoff Spacer M3x4, 2 items
-- Heat insert, 2 items
-- M3x8 bolt, 2 items
+| Component | Qty | Notes |
+|---|---|---|
+| RGB LED, common cathode, RKGB pinout | 4 | |
+| Resistor 100Ω | 9 | 4× green channel, 4× blue channel, 1× buzzer |
+| Resistor 150Ω | 4 | Red channel |
+| ESP32-C3 Super Mini | 1 | |
+| Active Buzzer 3V | 1 | |
+| PN532 NFC module | 1 | Wired in SPI mode |
+| Pin header male, 2.54mm | 24 | 16× for ESP32-C3 (usually included), 8× for PN532 |
+| Pin header female 8pin, 2.54mm | 1 | one row, 8 pin |
+| PCB standoff spacer M3×4 | 2 | |
+| Heat insert M3 | 2 | |
+| M3×8 bolt | 2 | |
