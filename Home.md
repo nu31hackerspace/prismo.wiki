@@ -21,3 +21,8 @@ The board is designed in KiCad as a single-layer PCB, with a spacing of at least
 ### PINS
 - PCB Board Pin Header male, 24 in total, 16 for supper mini (usually sold with the supper mini), 8 for PN532
 - PCB Board Pin Header male, one row for PN532, single row 8 Pin 
+
+### 
+- PCB Standoff Spacer M3x4, 2 items
+- Heat insert, 2 items
+- M3x8 bolt, 2 items
